@@ -8,13 +8,17 @@ This simple approach works of course, but is less than ideal for GURPS since it 
 
 One approach I have used with some success is to link several hidden "zone" tiles together using MATT and a basic Tagger naming scheme for the tiles.  
 
-The first is a Detection Zone that runs a DetectTraps macro. This works similar to the classic SpellDamage macro for GGA and is triggered by a MATT Chat Message containing GURPS-style trap details so that many different trap configurations can be handled. The format of DetectTraps command is explained below. Here is the MATT Trigger screen, which triggers for anyone On Enter:
-
-![image](https://github.com/user-attachments/assets/11748db1-72c0-41e7-b57e-7a733e0dedfe)
+The first is a Detection Zone that runs a DetectTraps macro. This works similar to the classic SpellDamage macro for GGA and is triggered by a MATT Chat Message containing GURPS-style trap details so that many different trap configurations can be handled. 
 
 If DetectTraps is successful as they enter this zone, the player gets a warning and nothing else happens. 
 
-If detection fails, then DetectTraps calls EvadeTrap or ResistEffect along with a Sequencer animation of the trap effect and the Tagger name of the next tile to trigger: the Activation Zone. This tile can only be activated manually because it shares a description of the trap effects, which you can easily tailor in the tile Trigger for the current scene. You can use the default finishing /anim or easily add your own choice. 
+If detection fails, then the trap is triggered. DetectTraps calls EvadeTrap or ResistEffect along with a Sequencer animation of the trap effect and the Tagger name of the next tile to trigger: the Activation Zone. This tile can only be activated manually because it shares a description of the trap effects, which you can easily tailor in the tile Trigger for the current scene. You can use the default finishing /anim or easily add your own choice. 
+
+# MATT configurations
+
+The format of DetectTraps chat command is explained below. Here is the MATT Trigger screen, which triggers for anyone On Enter:
+
+![image](https://github.com/user-attachments/assets/11748db1-72c0-41e7-b57e-7a733e0dedfe)
 
 The Activation Zone MATT would be something like:
 
