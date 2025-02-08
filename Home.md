@@ -64,25 +64,30 @@ The success and fail outcomes for DetectTraps will either warn the player about 
 
 Example chat commands to use in MATT:
 `
-    /:DetectTraps title="AxeTrap" dice=5d adds=2 type=cut armordiv=5 attrib=DX difmod=-4 skill=Acrobatics detectwith=!PER! detectdif=-6 
+    /:DetectTraps title="AxeTrap" dice=5d adds=2 type=cut armordiv=5 attrib=DX difmod=-4 skill=Acrobatics detectwith=!PER! detectdif=-6 tag=DungeonCave01AxeTrap01
 
-    /:DetectTraps title="Caltrops" dice=1 adds=0 type=thr armordiv=0 attrib=DX difmod=-2 skill=Acrobatics detectwith=!PER! detectdif=-2 traptag=DungeonCave05Caltrops01
+    /:DetectTraps title="Caltrops" dice=1 adds=0 type=thr armordiv=0 attrib=DX difmod=-2 skill=Acrobatics detectwith=!PER! detectdif=-2 tag=DungeonCave05Caltrops01
 
-    /:DetectTraps title="AlchemistFire" dice=4 adds=4 type=burn armordiv=5 attrib=DX difmod=-6 skill=Acrobatics detectwith=!PER! detectdif=-8 traptag=BXTrapStatue05
+    /:DetectTraps title="AlchemistFire" dice=4 adds=4 type=burn armordiv=5 attrib=DX difmod=-6 skill=Acrobatics detectwith=!PER! detectdif=-8 tag=BXTrapStatue05
 
-    /:DetectTraps title="YellowMold" dice=2 adds=3 type=tox armordiv=3 attrib=HT difmod=-6 skill=Jumping detectwith=!PER! detectdif=-6 traptag=BXTrapStatue01
+    /:DetectTraps title="YellowMold" dice=2 adds=3 type=tox armordiv=3 attrib=HT difmod=-6 skill=Jumping detectwith=!PER! detectdif=-6 tag=BXTrapStatue01
 
-    /:DetectTraps title="Poison" dice=1 adds=9 type=tox armordiv=3 attrib=HT difmod=-6 skill=Jumping detectwith=!PER! detectdif=-8 traptag=DungeonCave05TrapStatue03
+    /:DetectTraps title="Poison" dice=1 adds=9 type=tox armordiv=3 attrib=HT difmod=-3 skill=Jumping detectwith=!PER! detectdif=-8 tag=DungeonCave05TrapStatue03
+
+    /:DetectTraps title="Spike Trap" dice=1 adds=9 type=imp rsize=3 attrib=DX difmod=-6 skill=Acrobatics detectwith=!PER! tag=SpikeTrap01
+
+    /:DetectTraps title="Pitfall Trap" dice=3 adds=6 type=pi++ rsize=2 attrib=DX difmod=-4 skill=Jumping detectwith=!PER! tag=PitfallTrap01
+
+    /:DetectTraps title="AlchemistFire" dice=4 adds=4 type=burn rsize=3 attrib=DX difmod=-5 skill=Jumping detectwith=!PER! detectdif=-8 tag=BXTrapStatue05
+`
 
 Evade example:
 
-    /:EvadeTrap title="Spike Trap" dice=1 adds=9 type=imp rsize=3 attrib=DX detectdif=-6 skill=Acrobatics detectwith=!PER! traptag=SpikeTrap01
+`    /:EvadeTrap title="Spike Trap" dice=1 adds=9 type=imp rsize=3 attrib=DX difmod=-6 skill=Acrobatics detectwith=!PER! tag=SpikeTrap01
 
-    /:EvadeTrap title="Pitfall Trap" dice=3 adds=6 type=pi++ rsize=2 attrib=DX detectdif=-6 skill=Jumping detectwith=!PER! traptag=PitfallTrap01
+    /:EvadeTrap title="Pitfall Trap" dice=3 adds=3 type=pi++ rsize=2 attrib=DX difmod=-4 skill=Acrobatics detectwith=!PER! tag=PitfallTrap01
 
-    /:EvadeTrap title="Pitfall Trap" dice=3 adds=3 type=pi++ rsize=2 attrib=DX detectdif=-2 skill=Acrobatics detectwith=!PER! traptag=PitfallTrap01
-
-    /:EvadeTrap title="Spike Trap" dice=1 adds=9 type=imp rsize=3 attrib=DX detectdif=-6 skill=Acrobatics detectwith=!PER! traptag=SpikeTrap01
+    /:EvadeTrap title="AlchemistFire" dice=4 adds=4 type=burn rsize=3 attrib=DX difmod=-5 skill=Jumping detectwith=!PER! detectdif=-8 tag=BXTrapStatue05
 `
 
 
