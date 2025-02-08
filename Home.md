@@ -24,8 +24,21 @@ The Activation Zone MATT would be something like:
 
 ![image](https://github.com/user-attachments/assets/0192c9ea-26c4-433a-8dd0-4430c21f7dec)
 
-The format is:
-`Usage: /:DetectTraps title="<title>"" dice=<dice> adds=<adds> type=<type> armordiv=<divisor> rsize=<rsize> attrib=<attribute> difmod=<difficulty> skill=<skill> detectwith=<detectWith> detectdif=<detectDif> traptag=<trapTag>`
+# Using the DetectTraps script
+
+The DetectTraps script is a recipe book for some iconic trap types. It is meant to be expanded by you to fit your most fiendish trap designs.
+First, the included trap types are all designed to have nearly every aspect of the trap defined in a single-line macro chat command. How dangerous the trap is, which MATT tiles are triggered, and the description of the trap effect are all customizable without any Macro changes. 
+
+If you want to add new trap animation types, you will need to add the "recipe" in DetectTraps. This usually consists of a Sequencer script that works on current targets and takes the base Tagger name of your tile set for a given trap.
+
+DetectTraps gives characters who enter the Detection Zone tile a perception roll (with skill modifiers for Traps skill) to detect the trap; if detection fails, then it triggers an animation and either EvadeTrap (defaults are DX and Jumping) or ResistEffect.
+   
+Required Macros: DetectTraps, EvadeTrap, ResistEffect
+
+Optional Macros: PoisonSpray, YellowMoldSpores, AlchemistFire, SpikeTrap100x100px, SpikeTrap160x160px
+
+The usage format is a macro chat command:
+`/:DetectTraps title="<title>"" dice=<dice> adds=<adds> type=<type> armordiv=<divisor> rsize=<rsize> attrib=<attribute> difmod=<difficulty> skill=<skill> detectwith=<detectWith> detectdif=<detectDif> tag=<trapTag>`
 -   Title - name to display on dialog; usually the type of trap, such as "Spike Trap", "Caltrops", "Pitfall Trap", "Poison Gas", "YellowMold", "AlchemistFire", etc.
 -   Dice - dice of damage per energy point; may be a fraction
 -   Adds - modifier to each die of damage, zero if none
