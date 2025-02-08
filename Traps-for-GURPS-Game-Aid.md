@@ -24,6 +24,8 @@ The Activation Zone MATT would be something like:
 
 ![image](https://github.com/user-attachments/assets/0192c9ea-26c4-433a-8dd0-4430c21f7dec)
 
+[Instructions on how to import the MATT templates](https://github.com/devakm/gurps-traps/wiki/MATT-Trap-Templates)
+
 # Using the DetectTraps script
 
 The DetectTraps script is a recipe book for some iconic trap types. It is meant to be expanded by you to fit your most fiendish trap designs.
