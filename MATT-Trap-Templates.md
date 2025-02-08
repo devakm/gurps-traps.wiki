@@ -51,7 +51,7 @@ In addition to the typical Detection Zone, this set has an optional door trigger
 - fvtt-tiledata-revealtrapstatue02.json
 - fvtt-tiledata-spraysourcetrapstatue02.json
 
-YellowMold
+## YellowMold
 - fvtt-tiledata-detecttrapsyellowmold01.json
 - fvtt-tiledata-revealyellowmold01.json
 
