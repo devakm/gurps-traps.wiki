@@ -51,12 +51,20 @@ In addition to the typical Detection Zone, this set has an optional door trigger
 - fvtt-tiledata-revealtrapstatue02.json
 - fvtt-tiledata-spraysourcetrapstatue02.json
 
+YellowMold
+- fvtt-tiledata-detecttrapsyellowmold01.json
+- fvtt-tiledata-revealyellowmold01.json
+
 Misc
 - fvtt-tiledata-trapdescription.json
 
+# Tile Placement
 
+The two main tiles for each set (Detect and GMTargets) should overlap so the On Enter DetectTraps tile triggers after the token is already inside the manual trigger GMTargets, which will only be activated if DetectTraps fails.
 
+![image](https://github.com/user-attachments/assets/f428e0e1-ac85-4315-a898-b416c25a49c0)
 
+This screenshot has the normal Detect and GMTargets tiles, but also has a TrapStatue05 for the source of the spray animation, and an extra trigger on the door.
 
 
 
