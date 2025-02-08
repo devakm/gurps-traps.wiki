@@ -24,8 +24,8 @@ Your Placeholder will be replaced with the imported script. This Template can be
 
 These examples should be grouped in folders, but you'll have to do this yourself:
 
-Alchemist Fire
-- fvtt-tiledata-alchemistfiredoortrap01.json
+## Alchemist Fire
+In addition to the typical Detection Zone, this set has an optional door trigger. If the player clicks the door from a distance, they are moved to the door (and into the detection zone). This part is optional.
 - fvtt-tiledata-detecttrapsalchemistfiredoortrap01.json
 - fvtt-tiledata-gmtargetsforalchemistfiredoortrap01.json
 - fvtt-tiledata-moveplayertodoor01.json
