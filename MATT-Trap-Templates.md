@@ -31,21 +31,21 @@ In addition to the typical Detection Zone, this set has an optional door trigger
 - fvtt-tiledata-moveplayertodoor01.json
 - fvtt-tiledata-revealtrapstatue05.json
 
-Axe Trap
+## Axe Trap
 - fvtt-tiledata-detecttrapsaxetrap.json
 
-Caltrops
+## Caltrops
 - fvtt-tiledata-detecttrapscaltrops.json
 - fvtt-tiledata-trapeffectcaltrops.json
 
-Pitfall / Spike Trap
+## Pitfall / Spike Trap
 - fvtt-tiledata-detecttrapspitfall.json
 - fvtt-tiledata-gmtargetsforspiketrap01.json
 - fvtt-tiledata-revealspiketrap01.json
 - fvtt-tiledata-spiketraprevealart.json
 - fvtt-tiledata-spiketraptargets.json
 
-Poison Gas 
+## Poison Gas 
 - fvtt-tiledata-detecttrapspoisoncloud02.json
 - fvtt-tiledata-gmtargetsfortrapstatue02.json
 - fvtt-tiledata-revealtrapstatue02.json
