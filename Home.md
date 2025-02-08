@@ -31,7 +31,7 @@ The Activation Zone MATT would be something like:
 The DetectTraps script is a recipe book for some iconic trap types. It is meant to be expanded by you to fit your most fiendish trap designs.
 First, the included trap types are all designed to have nearly every aspect of the trap defined in a single-line macro chat command. How dangerous the trap is, which MATT tiles are triggered, and the description of the trap effect are all customizable without any Macro changes. 
 
-If you want to add new trap animation types, you will need to add the "recipe" in DetectTraps. This usually consists of a GGA a Sequencer script (like `/:PoisonSpray`) that works on current targets, or a simple GGA `!/anim` chat command combined with an explicit `/:TriggerTrap tag=${trapTag}`; both forms take the base Tagger name of your tile set for a given trap and look for another tile in the set, such as `Triggered${trapTag}` or `Reveal${trapTag}`. 
+If you want to add new trap animation types, you will need to add the "recipe" in DetectTraps. This usually consists of a GGA a Sequencer script (like `/:PoisonSpray tag=${trapTag}`) that works on current targets, or a simple GGA `!/anim` chat command combined with an explicit `/:TriggerTrap tag=${trapTag}`; both forms take the base Tagger name of your tile set for a given trap and look for another tile in the set, such as `Triggered${trapTag}` or `Reveal${trapTag}`. 
 
 DetectTraps gives characters who enter the Detection Zone tile a perception roll (with skill modifiers for Traps skill) to detect the trap; if detection fails, then it triggers an animation and either EvadeTrap (defaults are DX and Jumping) or ResistEffect.
    
