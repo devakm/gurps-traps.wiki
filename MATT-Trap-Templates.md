@@ -1,20 +1,64 @@
-MATT adds this wonderful **Tile Templates** button when you activate the tiles layer. If you want to create your own Tile Templates, see the [MATT wiki](https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Tile-Templates).
-
-If you are **not** using a local Foundry install, download the trap templates here: [TrapTiles](https://github.com/devakm/gurps-traps/blob/99e6279d2e052842a7cab8eb66385eb1ad732c7d/TrapTiles.zip) and extract the zip file; skip this if you are using a local Foundry install.
+MATT adds this wonderful **Tile Templates** button when you activate the tiles layer. 
 
 ![image](https://github.com/user-attachments/assets/092e755f-c2be-4fac-ad60-3de85bea61d0)
 
-Click this and you get the Tiles Directory
+If you want to create your own Tile Templates, see the [MATT wiki](https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Tile-Templates).
+
+If you are **not** using a local Foundry install, download the trap templates here: [TrapTiles](https://github.com/devakm/gurps-traps/blob/99e6279d2e052842a7cab8eb66385eb1ad732c7d/TrapTiles.zip) and extract the zip file; skip this if you are using a local Foundry install.
+
+To import the **Traps for GURPS Game Aid** sample Tile Templates, click to open the Tiles Directory:
+
 ![image](https://github.com/user-attachments/assets/746750c0-f91b-4f6c-b6cf-1c86f8dea82f)
+
+Create a Placeholder
 
 ![image](https://github.com/user-attachments/assets/6b60058e-909c-43ff-8c94-591c0fd2a296)
 
+Then right-click Placeholder and pick Import
+
 ![image](https://github.com/user-attachments/assets/018defc3-9f55-405e-a4aa-080565302cb9)
 
+If you are **not** using a local Foundry install, navigate to where you extracted the zip file (see above). If you are using a local Foundry install, navigate to `/Data/modules/gurps-traps/scripts/TrapTiles/`
 
-if you are using a local Foundry install, navigate to /Data/modules
-To import the Traps for GURPS Game Aid sample Tile Templates on
-To import the Traps for GURPS Game Aid sample Tile Templates on 
+Your Placeholder will be replaced with the imported script. This Template can be dragged onto a scene and customized as needed for the scene.
+
+These examples should be grouped in folders, but you'll have to do this yourself:
+
+Alchemist Fire
+- fvtt-tiledata-alchemistfiredoortrap01.json
+- fvtt-tiledata-detecttrapsalchemistfiredoortrap01.json
+- fvtt-tiledata-gmtargetsforalchemistfiredoortrap01.json
+- fvtt-tiledata-moveplayertodoor01.json
+- fvtt-tiledata-revealtrapstatue05.json
+
+Axe Trap
+- fvtt-tiledata-detecttrapsaxetrap.json
+
+Caltrops
+- fvtt-tiledata-detecttrapscaltrops.json
+- fvtt-tiledata-trapeffectcaltrops.json
+
+Pitfall / Spike Trap
+- fvtt-tiledata-detecttrapspitfall.json
+- fvtt-tiledata-gmtargetsforspiketrap01.json
+- fvtt-tiledata-revealspiketrap01.json
+- fvtt-tiledata-spiketraprevealart.json
+- fvtt-tiledata-spiketraptargets.json
+
+Poison Gas 
+- fvtt-tiledata-detecttrapspoisoncloud02.json
+- fvtt-tiledata-gmtargetsfortrapstatue02.json
+- fvtt-tiledata-revealtrapstatue02.json
+- fvtt-tiledata-spraysourcetrapstatue02.json
+
+Misc
+- fvtt-tiledata-trapdescription.json
+
+
+
+
+
+
 
 
 
