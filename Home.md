@@ -31,8 +31,7 @@ The Activation Zone MATT would be something like:
 The DetectTraps script is a recipe book for some iconic trap types. It is meant to be expanded by you to fit your most fiendish trap designs.
 First, the included trap types are all designed to have nearly every aspect of the trap defined in a single-line macro chat command. How dangerous the trap is, which MATT tiles are triggered, and the description of the trap effect are all customizable without any Macro changes. 
 
-If you want to add new trap animation types, you will need to add the "recipe" in DetectTraps. This usually consists of a GGA `!/anim` command 
- or a Sequencer script (like `/:PoisonSpray`) that works on current targets and takes the base Tagger name of your tile set for a given trap.
+If you want to add new trap animation types, you will need to add the "recipe" in DetectTraps. This usually consists of a GGA a Sequencer script (like `/:PoisonSpray`) that works on current targets, or a simple GGA `!/anim` chat command combined with an explicit `/:TriggerTrap tag=${trapTag}`; both forms take the base Tagger name of your tile set for a given trap and look for another tile in the set, such as `Triggered${trapTag}` or `Reveal${trapTag}`. 
 
 DetectTraps gives characters who enter the Detection Zone tile a perception roll (with skill modifiers for Traps skill) to detect the trap; if detection fails, then it triggers an animation and either EvadeTrap (defaults are DX and Jumping) or ResistEffect.
    
@@ -43,14 +42,14 @@ Optional Macros: PoisonSpray, YellowMoldSpores, AlchemistFire, SpikeTrap100x100p
 The usage format is a macro chat command:
 `/:DetectTraps title="<title>"" dice=<dice> adds=<adds> type=<type> armordiv=<divisor> rsize=<rsize> attrib=<attribute> difmod=<difficulty> skill=<skill> detectwith=<detectWith> detectdif=<detectDif> tag=<trapTag>`
 -   Title - name to display on dialog; usually the type of trap, such as "Spike Trap", "Caltrops", "Pitfall Trap", "Poison Gas", "YellowMold", "AlchemistFire", etc.
--   Dice - dice of damage per energy point; may be a fraction
+-   Dice - dice of damage
 -   Adds - modifier to each die of damage, zero if none
 -   Type - Damage type (cr, cut, burn, etc...)
 -   Divisor - Reduce DR by (x)
 -   Radius - spread to Radius hexes
 -   Attribute - DX, ST, DX, IQ, Will, etc for Evade or Resist
 -   DifMod - Difficulty Modifier; corresponds to margin of success when the trap was created;
--   Skill - Skill name Precheck to evade, i.e. Acrobatics
+-   Skill - Skill name Precheck to evade, i.e. Acrobatics; default is Jumping
 -   DetectWith - defaults to PER; could be vision, hearing, etc.
 -   Detect Difficulty - defaults to DifMod; use this if detection is harder or easier than evasion/resistance
 -   Trap Tag - the Tagger tag base string for this trap
