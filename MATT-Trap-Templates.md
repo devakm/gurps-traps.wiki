@@ -2,7 +2,7 @@ MATT adds this wonderful **Tile Templates** button when you activate the tiles l
 
 ![image](https://github.com/user-attachments/assets/092e755f-c2be-4fac-ad60-3de85bea61d0)
 
-If you want to create your own Tile Templates, see the [MATT wiki](https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Tile-Templates).
+If you want to create your own Tile Templates, see the [MATT wiki](https://github.com/ironmonk88/monks-module-wiki/wiki/MATT-Tile-Templates). For general usage of MATT, there are tons of great videos on YouTube, such as the [Baileywiki Tutorials](https://www.youtube.com/playlist?list=PLbNUuLLqMgaDtCS9bUF7iSbu52anen7tx).
 
 If you are **not** using a local Foundry install, download the trap templates here: [TrapTiles](https://github.com/devakm/gurps-traps/blob/99e6279d2e052842a7cab8eb66385eb1ad732c7d/TrapTiles.zip) and extract the zip file; skip this if you are using a local Foundry install.
 
