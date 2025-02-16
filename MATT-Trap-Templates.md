@@ -26,8 +26,8 @@ These examples should be grouped in folders, but you'll have to do this yourself
 
 ## Alchemist Fire
 In addition to the typical Detection Zone, this set has an optional door trigger. If the player clicks the door from a distance, they are moved to the door (and into the detection zone). This part is optional.
-- fvtt-tiledata-detecttrapsalchemistfiredoortrap01.json
-- fvtt-tiledata-gmtargetsforalchemistfiredoortrap01.json
+- fvtt-tiledata-detecttrapsalchemistfire01.json
+- fvtt-tiledata-gmtargetsforalchemistfire01.json
 - fvtt-tiledata-moveplayertodoor01.json
 - fvtt-tiledata-revealtrapstatue05.json
 
