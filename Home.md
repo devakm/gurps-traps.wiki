@@ -37,7 +37,7 @@ Required Macros: DetectTraps, EvadeTrap, ResistEffect
 
 Optional Macros: PoisonSpray, YellowMoldSpores, AlchemistFire, SpikeTrap100x100px, SpikeTrap160x160px
 
-The usage format is a macro chat command:
+The usage format is a GGA macro chat command that can be issued as a chat message or in JavaScript using GURPS.executeOTF():
 `/:DetectTraps title="<title>"" dice=<dice> adds=<adds> type=<type> armordiv=<divisor> rsize=<rsize> attrib=<attribute> difmod=<difficulty> skill=<skill> detectwith=<detectWith> detectdif=<detectDif> tag=<trapTag>`
 -   Title - name to display on dialog; usually the type of trap, such as "Spike Trap", "Caltrops", "Pitfall Trap", "Poison Gas", "YellowMold", "AlchemistFire", etc.
 -   Dice - dice of damage
@@ -52,7 +52,15 @@ The usage format is a macro chat command:
 -   Detect Difficulty - defaults to DifMod; use this if detection is harder or easier than evasion/resistance
 -   Trap Tag - the Tagger tag base string for this trap
 
-`/:DetectTraps title="AxeTrap" dice=5d adds=2 type=cut armordiv=5 attrib=DX difmod=-4 skill=Acrobatics detectwith=!PER! detectdif=-6 tag=AxeTrap02` 
+For example, just the command for AxeTrap:
+
+`/:DetectTraps title="AxeTrap" dice=5d adds=2 type=cut armordiv=5 attrib=DX difmod=-4 skill=Acrobatics detectwith=!PER! detectdif=-6 tag=DC01AxeTrap02` 
+
+or the macro, in this case DC01DetectAlchemistFire:
+```js
+let OtF = `/:DetectTraps title="AlchemistFire" dice=4 adds=4 type=burn rsize=3 attrib=DX difmod=-6 skill=Jumping detectwith=!PER! detectdif=-8 tag=DC01TrapStatue05`;
+GURPS.executeOTF(OtF);
+```
 
 The success and fail outcomes for DetectTraps will either warn the player about the trap or trigger it. If triggered, depending on the "title type" of the trap, the result would be to spawn either EvadeTrap or ResistEffect macros using nearly the same format as DetectTraps:
 
