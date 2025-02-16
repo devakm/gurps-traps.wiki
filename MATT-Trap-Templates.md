@@ -70,8 +70,10 @@ This screenshot has the normal Detect and GMTargets tiles, but also has a TrapSt
 1. Give the Triggering Token owner a penalty to detect traps. This is a chat command currently but might need to be changed into a macro. The command is `/r [-5 to Detect Traps]`
 ![image](https://github.com/user-attachments/assets/33e85ed8-d34d-4116-8fc1-0e721ce29eef)
 2. Move Triggering Token to the small tile.
-![image](https://github.com/user-attachments/assets/59973090-c518-4bbf-b27f-255eaf081d92)
+![image](https://github.com/user-attachments/assets/befdd542-1ac2-4ca4-b4e3-7ab0558888da)
 3. Trigger the Detect Traps tile. 
+![image](https://github.com/user-attachments/assets/1a728cdb-2163-4701-8fb2-6d3ba7ddd469)
+
 
 
 
