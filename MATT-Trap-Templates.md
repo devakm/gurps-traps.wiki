@@ -64,7 +64,14 @@ The two main tiles for each set (Detect and GMTargets) should overlap so the On 
 
 ![image](https://github.com/user-attachments/assets/f428e0e1-ac85-4315-a898-b416c25a49c0)
 
-This screenshot has the normal Detect and GMTargets tiles, but also has a TrapStatue05 for the source of the spray animation, and an extra trigger on the door.
+This screenshot has the normal Detect and GMTargets tiles, but also has a TrapStatue05 for the source of the spray animation, and an extra trigger on the door. The door itself triggers a small tile in the doorway. That tile has several Trigger Actions:
+![image](https://github.com/user-attachments/assets/e23ac05a-15d4-4d79-b2d3-551030734bbe)
+
+1. Give the Triggering Token owner a penalty to detect traps. This is a chat command currently but might need to be changed into a macro. The command is `/r [-5 to Detect Traps]`
+![image](https://github.com/user-attachments/assets/33e85ed8-d34d-4116-8fc1-0e721ce29eef)
+2. Move Triggering Token to the small tile.
+![image](https://github.com/user-attachments/assets/59973090-c518-4bbf-b27f-255eaf081d92)
+3. Trigger the Detect Traps tile. 
 
 
 
